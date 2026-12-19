@@ -1,0 +1,6 @@
+# Private tools: keep these on your own computer only, never upload them here.
+pavers-map-updater.html
+*updater*
+pavers-map-code.txt
+*.xlsx
+source/
