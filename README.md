@@ -4,13 +4,9 @@ Since 2015, the Princeton Education Foundation has offered custom brick engravin
 
 This map is designed only for personal or research purposes. Commercial use, AI use, scraping or bulk copying of the brick data is not permitted.
 
-## Report An Edit
+## Report An Edit or Removal Request
 
-The map is provided as-is. Brick text and positions were transcribed by hand and may contain errors. Please report any errors or corrections to (email coming soon).
-
-## Request Removal
-
-This project shows only the text engraved on publicly visible bricks. It collects no visitor information and uses no cookies or tracking. The page loads its fonts from Google Fonts, which receives a visitor’s IP address. To ask for a brick’s text to be removed from the map, contact (email coming soon).
+The map is a transcription of publicly displayed bricks. Brick text and positions were transcribed by hand and may contain errors. Please report any errors, corrections, or removal requests to (email coming soon).
 
 ## Copyright
 
@@ -20,7 +16,7 @@ All rights in this work are reserved for purposes of laws in all jurisdictions p
 
 ## Cite This Work
 
-"Princeton Pavers Map at Viking Village." 2026, Version 1.0, kessler-html.github.io/Princeton-Pavers/.
+"Princeton Pavers Map at Viking Village." 2026, Version 1.0, https://princeton-education-foundation.github.io/Princeton-Pavers/.
 
 ## AI Disclaimer
 
