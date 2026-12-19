@@ -10,13 +10,13 @@ The map is a transcription of publicly displayed bricks. Brick text and position
 
 ## Copyright
 
-© 2026 Princeton Pavers Project. All rights reserved. No part of this project, its code, or its design may be copied, modified, or republished without written permission.
+© 2026 Princeton Education Foundation. All rights reserved. No part of this project, its code, or its design may be copied, modified, or republished without written permission.
 
 All rights in this work are reserved for purposes of laws in all jurisdictions pertaining to data mining or AI training, including but not limited to Article 4(3) of Directive (EU) 2019/790. This work may not be used to train AI.
 
 ## Cite This Work
 
-"Princeton Pavers Map at Viking Village." 2026, Version 1.0, https://princeton-education-foundation.github.io/Princeton-Pavers/.
+Princeton Education Foundation. "Princeton Pavers Map at Viking Village." 2026, Version 1.0, https://princeton-education-foundation.github.io/Princeton-Pavers/.
 
 ## AI Disclaimer
 
@@ -24,7 +24,7 @@ The initial HTML formatting code was conceived with Figma AI and finalized with 
 
 ## Non-affiliation
 
-This mapping project is not affiliated with nor endorsed, certified, or maintained by Princeton City Schools. The views and opinions written and expressed on pavers are entirely of the purchaser and do not reflect any views or opinions of Princeton City Schools, the Princeton Education Foundation, or the creators of this project.
+This mapping project is maintained by the Princeton Education Foundation and is not affiliated with nor endorsed, certified, or maintained by Princeton City Schools. The views and opinions written and expressed on pavers are entirely of the purchaser and do not reflect any views or opinions of Princeton City Schools, the Princeton Education Foundation, or the creators of this digital mapping project.
 
 ## Version History
 
