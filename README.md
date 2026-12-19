@@ -4,8 +4,6 @@ Since 2015, the Princeton Education Foundation has offered custom brick engravin
 
 This map is designed only for personal or research purposes. Commercial use, AI use, scraping or bulk copying of the brick data is not permitted.
 
-The live map is `index.html`, published with GitHub Pages.
-
 ## Report An Edit
 
 The map is provided as-is. Brick text and positions were transcribed by hand and may contain errors. Please report any errors or corrections to (email coming soon).
