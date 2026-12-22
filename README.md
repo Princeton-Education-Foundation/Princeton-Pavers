@@ -6,7 +6,7 @@ This map is designed only for personal or research purposes. Commercial use, AI 
 
 ## Report An Edit or Removal Request
 
-The map is a transcription of publicly displayed bricks. Brick text and positions were transcribed by hand and may contain errors. Please report any errors, corrections, or removal requests to (email coming soon).
+The map is a transcription of publicly displayed bricks. Brick text and positions were transcribed by hand and may contain errors. Please report any errors, corrections, or removal requests to president@princetoneducationfoundation.org.
 
 ## Copyright
 
@@ -20,7 +20,7 @@ Princeton Education Foundation. "Princeton Pavers Map at Viking Village." 2026, 
 
 ## AI Disclaimer
 
-The initial HTML formatting code was conceived with Figma AI and finalized with Claude AI Opus 5.5 (Anthropic). Future version updates to the project will be made without AI using a separate HTML updater. To report any concerns, contact (email coming soon).
+The initial HTML formatting code was conceived with Figma AI and finalized with Claude AI Opus 5.5 (Anthropic). Future version updates to the project will be made without AI using a separate HTML updater. To report any concerns, contact president@princetoneducationfoundation.org.
 
 ## Non-affiliation
 
